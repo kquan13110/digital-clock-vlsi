@@ -1,0 +1,100 @@
+# Archives and private/local documents
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.pdf
+
+# Simulation outputs and waveforms
+*.vcd
+*.fst
+*.fsdb
+*.wlf
+*.vpd
+*.lxt
+*.lxt2
+*.ghw
+*.trn
+transcript
+vsim.wlf
+dump.vcd
+wave.vcd
+
+# Icarus Verilog
+*.vvp
+a.out
+
+# ModelSim / Questa
+work/
+modelsim.ini
+questa.ini
+*.mpf
+*.mti
+*.ucdb
+*.qdb
+*.dbg
+wlft*
+
+# Verilator
+obj_dir/
+*.verilator*
+
+# Cadence Genus / Innovus / Tempus / Joules
+genus.*
+innovus.*
+tempus.*
+joules.*
+*.cmd*
+*.log
+*.rpt
+*.rep
+*.summary
+*.sdf
+*.spef
+*.sdc.tmp
+*.enc
+*.dat
+*.db
+*.lib.tmp
+*.lef.tmp
+*.def.tmp
+*.ctstch
+*.route
+*.ipo
+*.eco
+*.f
+*.key
+*.history
+*.journal
+*.jou
+*.rda*
+*.rsz*
+
+# Build, cache, and temporary files
+build/
+run/
+runs/
+out/
+outputs/
+results/
+sim/build/
+.cache/
+.pytest_cache/
+__pycache__/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local agent/runtime metadata
+.agents/
+.codex/
